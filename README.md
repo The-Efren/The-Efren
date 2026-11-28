@@ -39,7 +39,7 @@ I enjoy building practical identity solutions, troubleshooting federation and au
 
 ### Identity & Access Management
 
-- **[Okta IAM & SSO Federation Lab](PASTE-REPOSITORY-URL-HERE)**  
+- **[Okta IAM & SSO Federation Lab](https://github.com/The-Efren/efren-tech-sso-lab)**  
   Built an Okta-based identity lab implementing SAML 2.0, OIDC Authorization Code Flow with PKCE, and SCIM 2.0 provisioning/deprovisioning. Configured MFA policies, implemented signature verification, and federated Okta with Microsoft Entra ID. Documented implementation, security testing, and troubleshooting findings.
 
 ### Cloud & Infrastructure
