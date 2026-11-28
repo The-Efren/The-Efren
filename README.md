@@ -1,51 +1,58 @@
 # Hello, I'm Efren
 <a href="https://www.linkedin.com/in/efren-martinez-it/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-## About me
+## About Me
 
-U.S. Army veteran and IT professional with 5+ years of experience in cloud identity, network security, and enterprise infrastructure. I specialize in securing who has access to what: designing and supporting identity and access controls in Microsoft Entra ID, Conditional Access, Intune, and Microsoft 365.  
-My background in IT support and government contracting taught me to work in secure, compliance-driven environments where access has to be least-privilege, auditable, and well documented. I'm now moving into an IAM / Cloud Identity Engineer role, building hands-on Azure projects and automating identity workflows with PowerShell.
+U.S. Army veteran and IT professional with 4+ years of experience supporting enterprise infrastructure, cloud identity, and security across managed IT and government contracting environments.
 
-Certifications:  
-• CompTIA Security+  
-• Microsoft Certified: Azure Fundamentals (AZ-900)  
-• Microsoft Certified: Azure Administrator Associate (AZ-104)  
-• *In progress: Microsoft Certified: Identity and Access Administrator Associate (SC-300)*
+My experience includes Microsoft Entra ID, Active Directory, identity lifecycle management, Conditional Access, MFA, RBAC, and Microsoft 365 administration. I have supported identity provisioning, access management, and security controls across enterprise environments.
 
+I'm focused on advancing my career in **Identity and Access Management (IAM) and Cloud Identity Engineering**. Through hands-on projects, I'm expanding my experience beyond Microsoft Entra ID into Okta, SAML 2.0, OpenID Connect (OIDC), and SCIM 2.0.
 
-Actively seeking: IAM Analyst/Engineer, Cloud Identity Engineer, Azure Administrator, and Cloud Security roles. Previously held a Secret clearance (expired 2024).
+I enjoy building practical identity solutions, troubleshooting federation and authentication issues, and documenting implementations with an emphasis on least privilege, security, and automation.
+
+**Actively seeking:** IAM Analyst, IAM Administrator, Junior IAM Engineer, Cloud Identity Engineer, and Identity Security roles.
+
+**Military:** U.S. Army veteran | Previously held Secret clearance.
 
 ## Certifications
-<div>
-<img width="150" height="150" alt="comptia-security-ce-certification" src="https://github.com/user-attachments/assets/abebdfc0-3ed8-4f21-8767-7c2350593d9d" />
 
-  <img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/18d1ab4b-db8c-4d2f-86df-de82c0102711" />
+- CompTIA Security+
+- Microsoft Certified: Azure Fundamentals (AZ-900)
+- Microsoft Certified: Azure Administrator Associate (AZ-104)
 
-  <img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/5b339515-dac5-4fc3-8be8-acb6dacd8a62" />
+## IAM & Technical Skills
 
-## IAM skills
-
-| Area | Experience |
+| Area | Technologies & Experience |
 |---|---|
-| **Identity platform** | Microsoft Entra ID (Azure AD), hybrid identity (Entra Connect, PHS), identity lifecycle management (joiner / mover / leaver) |
-| **Access control** | RBAC, Conditional Access, MFA, least-privilege design |
-| **Endpoint & M365** | Microsoft Intune, Microsoft 365 administration |
-| **Cloud & network security** | Azure VNets, NSGs, VPN Gateway, DNS, hybrid cloud architecture |
-| **Automation** | PowerShell, Terraform (learning), ARM templates, Git, GitHub Actions, CI/CD |
-| **Compliance mindset** | Government contracting, secure and regulated environments |
+| **Identity Platforms** | Microsoft Entra ID, Active Directory, Okta (hands-on lab) |
+| **Identity & Access Management** | User lifecycle management (JML), RBAC, group-based access, provisioning and deprovisioning |
+| **Authentication & Federation** | SAML 2.0, OIDC, SSO, MFA, Conditional Access, PKCE |
+| **Identity Provisioning** | SCIM 2.0, Entra Connect Sync, Password Hash Synchronization, attribute mapping |
+| **Endpoint & M365** | Microsoft Intune, Microsoft 365 administration, Exchange Online |
+| **Cloud & Infrastructure** | Azure, VNets, NSGs, VPN Gateway, DNS, hybrid identity |
+| **Automation & Development** | PowerShell, Terraform (learning), ARM templates |
+| **Tools & Workflow** | Git, GitHub Actions, GitHub Codespaces, ServiceNow |
+| **Security Practices** | Least privilege, authentication security, certificate validation, JWT/JWKS verification, audit logging |
 
-  
+## Projects
 
+### Identity & Access Management
 
-  ## Projects
-- <a href="https://github.com/The-Efren/cloud-resume">Cloud Resume Challenge</a>
-- <a href="https://github.com/The-Efren/VMware-to-Azure-Migration-Lab">VMware to Azure Migration Lab</a>
-- <a href="https://github.com/The-Efren/Cloud-Security-Engineering-Lab-Designing-Azure-Honeypot-Infrastructure-and-Detection-Pipelines">Cloud Security Engineering Lab: Azure Honeypot, Centralized Logging, and Threat Detection</a>
+- **[Okta IAM & SSO Federation Lab](PASTE-REPOSITORY-URL-HERE)**  
+  Built an Okta-based identity lab implementing SAML 2.0, OIDC Authorization Code Flow with PKCE, and SCIM 2.0 provisioning/deprovisioning. Configured MFA policies, implemented signature verification, and federated Okta with Microsoft Entra ID. Documented implementation, security testing, and troubleshooting findings.
 
+### Cloud & Infrastructure
 
+- <a href="https://github.com/The-Efren/VMware-to-Azure-Migration-Lab">VMware to Azure Migration Lab</a>  
+  Hands-on hybrid identity migration lab using Windows Server Active Directory, Microsoft Entra Connect Sync, and Password Hash Synchronization.
 
->
+- <a href="https://github.com/The-Efren/Cloud-Security-Engineering-Lab-Designing-Azure-Honeypot-Infrastructure-and-Detection-Pipelines">Cloud Security Engineering Lab</a>  
+  Azure honeypot infrastructure, centralized logging, and threat detection pipelines.
 
+- <a href="https://github.com/The-Efren/cloud-resume">Cloud Resume Challenge</a>  
+  Azure-hosted resume website incorporating Azure Functions, Cosmos DB, and GitHub Actions CI/CD.
 
-</div>
+---
 
+*Building practical identity, cloud, and security solutions through continuous hands-on learning.*
