@@ -13,7 +13,7 @@ I enjoy building practical identity solutions, troubleshooting federation and au
 
 **Actively seeking:** IAM Analyst, IAM Administrator, Junior IAM Engineer, Cloud Identity Engineer, and Identity Security roles.
 
-**Military:** U.S. Army veteran | Previously held Secret clearance.
+**Military:** U.S. Army veteran | Previously held U.S. Secret security clearance (inactive).
 
 ## Certifications
 
